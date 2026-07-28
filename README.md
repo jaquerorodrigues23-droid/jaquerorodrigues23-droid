@@ -1,16 +1,18 @@
-## Hi there 👋
+# Jaqueline Rodrigues
+**Operations & Hardware Specialist | Quality Lead**  
+📍 Bay Area, CA  
 
-<!--
-**jaquerorodrigues23-droid/jaquerorodrigues23-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🛠️ About Me
+Results-driven hardware operations and quality professional with 8+ years of experience scaling complex electromechanical systems at Tesla and Verily (Alphabet). Proven background bridging early prototyping, hardware debugging, and line readiness in fast-paced lab and production environments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- ⚙️ **Core Expertise:** Electromechanical Hardware Assembly, System Debugging & Triage, Equipment Validation (IQ/OQ/PQ), Quality Gates (OTB), SOP & Work Instruction Drafting.
+- 📋 **Tools & Software:** Arena, Jira, Linear, Notion, Agile, Mender, ERP & Serialization Systems.
+- 🏎️ **Interests:** Rapid Prototyping, Robotics, Scientific Automation, Continuous Improvement.
+
+---
+
+### 📫 Connect With Me
+- **LinkedIn:** [linkedin.com/in/arodriguesjaqueline](https://linkedin.com/in/arodriguesjaqueline)
 -->
